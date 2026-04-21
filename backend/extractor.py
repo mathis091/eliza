@@ -95,7 +95,7 @@ JSON:
         # "stop": ["\n\n", "```"],
     }
 
-    async with httpx.AsyncClient(timeout=120.0) as client:
+    async with httpx.AsyncClient(timeout=150.0) as client:
         response = await client.post(f"{OLLAMA_URL}/api/chat", json=payload)
         data = response.json()
         print(f"Status Code: {response.status_code}")
